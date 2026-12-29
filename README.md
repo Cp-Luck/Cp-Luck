@@ -40,7 +40,7 @@ Shows one electric feeder fault on a single screen by lining up a protective rel
 
 ## Education
 
-- M.S. Data Science, Colorado School of Mines — *expected May 2027*
+- M.S. Data Science, Colorado School of Mines — *expected December 2027*
 - B.S. Computer Science, Colorado School of Mines — *December 2025*
 
 ## Hackathons
