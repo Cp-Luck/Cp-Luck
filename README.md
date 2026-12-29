@@ -4,6 +4,8 @@
 
 Currently focused on **AI/ML engineering, backend development, and production-ready Python applications.**
 
+Also building skills in **SCADA and electric utility systems**, through hands-on projects with relay event data, operations logs, and a simulated DNP3 substation.
+
 [LinkedIn](https://www.linkedin.com/in/caleb-pham-0629a7287) · [phamcal2003@gmail.com](mailto:phamcal2003@gmail.com)
 
 ## Featured Projects
