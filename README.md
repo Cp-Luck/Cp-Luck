@@ -23,6 +23,11 @@ CNN trained on FER-2013 to classify seven facial expressions. Documents the comp
 `Python` `PyTorch` `scikit-learn`
 **66.0% test accuracy · per-class evaluation · reproducible experiments**
 
+**[Feeder Event Viewer](https://github.com/Cp-Luck/feeder-event-viewer)**
+Shows one electric feeder fault on a single screen by lining up a protective relay's event file with SCADA and dispatcher logs. All data is fictional.
+`Python` `Streamlit` `pandas` `Plotly` `pytest`
+**46 automated tests · fault currents match the relay's own figures within 1 A**
+
 ## Technologies
 
 **Languages:** Python, TypeScript, JavaScript
